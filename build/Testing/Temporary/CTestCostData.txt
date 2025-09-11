@@ -1,0 +1,30 @@
+tests_NOT_BUILT-b12d07c 0 0
+Student 0 0
+Instructor 0 0
+CSV 0 0
+Validation 0 0
+Round-trip 0 0
+Instructor 0 0
+Student 0 0
+Student 0 0
+Instructor 0 0
+CSV 0 0
+Validation 0 0
+Round-trip 0 0
+Instructor 0 0
+Student 0 0
+Student 0 0
+Instructor 0 0
+CSV 0 0
+Validation 0 0
+Round-trip 0 0
+Instructor 0 0
+Student 0 0
+Student JSON serialization 1 0.503083
+Instructor YAML serialization 1 0.0033625
+CSV escaping handles commas and quotes 1 0.00362856
+Validation throws on bad email 1 0.0775814
+Round-trip JSON -> object -> JSON equality 1 0.00471045
+Instructor from_json validation 1 0.00577839
+Student round-trip JSON parsing 1 0.00774657
+---
